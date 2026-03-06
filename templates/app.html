@@ -3108,10 +3108,7 @@
               <div className="form-group">
                 <label className="form-label">{t('language')}</label>
                 <select className="form-input form-select" value={form.language} onChange={e => set('language', e.target.value)}>
-                  {[
-                    'Arabic', 'Chinese', 'English', 'French', 'German', 'Hindi', 'Indonesian', 'Italian', 'Japanese', 'Korean',
-                    'Portuguese', 'Russian', 'Spanish', 'Telugu', 'Turkish', 'Vietnamese'
-                  ].sort().map(v => <option key={v}>{v}</option>)}
+                  {['English', 'Hindi', 'Telugu'].sort().map(v => <option key={v}>{v}</option>)}
                 </select>
               </div>
 
@@ -4004,10 +4001,7 @@
             <div className="settings-row">
               <div><div className="settings-label">{t('language')}</div><div className="settings-desc">App display language</div></div>
               <select className="settings-select" value={sett.language} onChange={e => sset('language', e.target.value)}>
-                {[
-                  'Arabic', 'Chinese', 'English', 'French', 'German', 'Hindi', 'Indonesian', 'Italian', 'Japanese', 'Korean',
-                  'Portuguese', 'Russian', 'Spanish', 'Telugu', 'Turkish', 'Vietnamese'
-                ].sort().map(v => <option key={v}>{v}</option>)}
+                {['English', 'Hindi', 'Telugu'].sort().map(v => <option key={v}>{v}</option>)}
               </select>
             </div>
             <div className="settings-row">
